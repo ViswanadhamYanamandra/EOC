@@ -1,2 +1,0 @@
-
-EOC_lab_practical
