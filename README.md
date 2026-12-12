@@ -1,2 +1,2 @@
 # EOC
-EOC lab
+EOC_lab_practical
